@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>sidra portfolio</title>
     <link rel="stylesheet" href="styles.css">
-   
+
 </head>
 
 <body>
@@ -17,7 +17,12 @@
                 <div class="nav-logo">
                     <img src="./assest/SG.svg" alt="">
                 </div>
-                <div class="nav-items_containers">
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span class="toggle"></span>
+                    <span class="toggle"> </span>
+                    <span class="toggle"></span>
+                </div>
+                <div class="nav-items_containers" id="navMenu">
                     <span class="nav-items">
                         <a href="#heroBanner_section" class="nav-links">About</a>
                     </span>
@@ -25,10 +30,10 @@
                         <a href="#services-section" class="nav-links">Service</a>
                     </span>
                     <span class="nav-items">
-                        <a href="project-section" class="nav-links">Portfolio</a>
+                        <a href="#project-section" class="nav-links">Portfolio</a>
                     </span>
                     <span class="nav-items">
-                        <a href="#footer-section" class="nav-links" >Contact</a>
+                        <a href="#footer-section" class="nav-links">Contact</a>
                     </span>
                 </div>
             </nav>
@@ -52,10 +57,12 @@
                                 Focused on usability, accessibility, and business goals</p>
                         </div>
                         <div class="herobanner-social_links">
-                            <a href="https://www.instagram.com/spaceux.ui/" class="social-links social-links-1 "target="_blank"><img src="./assest/instagram.svg"
-                                    class="social-logo" alt="instagram logo" ></a>
-                            <a href="https://www.linkedin.com/in/sidra-gyas-3085973a6/" class="social-links social-links-2" target="_blank"><img src="./assest/linkdin.svg"
-                                    class="social-logo" alt="instagram logo" ></a>
+                            <a href="https://www.instagram.com/spaceux.ui/" class="social-links social-links-1 "
+                                target="_blank"><img src="./assest/instagram.svg" class="social-logo"
+                                    alt="instagram logo"></a>
+                            <a href="https://www.linkedin.com/in/sidra-gyas-3085973a6/"
+                                class="social-links social-links-2" target="_blank"><img src="./assest/linkdin.svg"
+                                    class="social-logo" alt="instagram logo"></a>
                         </div>
                         <div class="heroBanner-content_buttons">
                             <a class="heroBnner-btn heroBnner-btn-1" href="#" role="button">View case study</a>
@@ -231,7 +238,7 @@
     <!-- project section start -->
     <div class="container project-container">
         <div class="inner-container">
-            <section class="projcet-section" id ="project-section">
+            <section class="projcet-section" id="project-section">
                 <div class="project-heading-container">
                     <h3 class="poject-heading">Projects</h3>
                 </div>
@@ -355,7 +362,7 @@
                     </span>
                     <h4 class="opp-title">Let’s Work Together To Transform Your Ideas Into Stunning Designs.</h4>
 
-                </div >
+                </div>
                 <div class="hire-btn-section">
                     <a class="hire-btn" href="#" role="button">Hire Me!</a>
                 </div>
@@ -372,7 +379,8 @@
                 </div>
                 <div class="summery-content">
                     <h4 class="summery-heading"> Hello,Again!</h4>
-                    <p class="summery-text summery-text-1">I’m always open to interesting work and genuine folks. feel free to drop
+                    <p class="summery-text summery-text-1">I’m always open to interesting work and genuine folks. feel
+                        free to drop
                         me a text for either a coffee, work inquiries or other engagement </p>
                     <p class="summery-text summery-text-2">“Available for freelance and full-time opportunities.”</p>
                 </div>
@@ -390,17 +398,20 @@
                 <div>
                     <p class="footer_title">Say Hello</p>
                 </div>
-                <div>
-                    <a class="footer-gmail_link" href="mailto:sidragyas@gmail.com">sidragyas@gmail. com</a>
+                <div class="email-box">
+                    <a class="footer-gmail_link" href="mailto:sidragyas@gmail.com">
+                        <span class="email-icon">✉</span>
+                        sidragyas@gmail.com
+                    </a>
                 </div>
                 <div class="footer-logo_container">
                     <div class="logo-links_container">
-                        <a href="https://www.instagram.com/spaceux.ui/" class="footer-logo_links" target="_blank"><img src="./assest/footer_instagram-02.svg"
-                                alt="instagram logo"></a>
+                        <a href="https://www.instagram.com/spaceux.ui/" class="footer-logo_links" target="_blank"><img
+                                src="./assest/footer_instagram-02.svg" alt="instagram logo"></a>
                     </div>
                     <div class="logo-links_container">
-                        <a href="https://www.linkedin.com/in/sidra-gyas-3085973a6/" class="footer-logo_links" target="_blank"><img src="./assest/footer_linkdin-02.svg"
-                                alt="instagram logo"></a>
+                        <a href="https://www.linkedin.com/in/sidra-gyas-3085973a6/" class="footer-logo_links"
+                            target="_blank"><img src="./assest/footer_linkdin-02.svg" alt="instagram logo"></a>
                     </div>
                 </div>
             </footer>
@@ -408,7 +419,7 @@
     </div>
     <!--footer section end-->
 
-   <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
